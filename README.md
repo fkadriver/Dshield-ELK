@@ -1,3 +1,5 @@
+
+
 # DShield-ELK
 ## ​DShield monitoring with a Docker ELK stack
 Updated version of this is currently being hosted at https://github.com/bruneaug/DShield-SIEM
@@ -86,7 +88,7 @@ It is put together using the [Getting started with the Elastic Stack and Docker-
     - **5601** : Kibana
         - User: elastic
         - Password: **${ELASTIC\_PASSWORD}**
-        - [https://localhost:5601](https://localhost:5601)
+        - [http://localhost:5601](http://localhost:5601)
     - **9200** : Elastic
         - User: elastic
         - Password: **${ELASTIC\_PASSWORD}**
